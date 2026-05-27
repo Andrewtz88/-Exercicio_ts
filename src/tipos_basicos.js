@@ -1,0 +1,20 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+let estaChovendo = true;
+estaChovendo = true;
+let idade = 27;
+let altura = 1.75;
+const nacionalidade = "brasileira";
+const colegas = ["Lucas", "Fernanda"];
+const tecnologias = ["html", "css", "js"];
+const notas = [7, 9, 5, 8];
+const lista = ['André', true, 27];
+let idadeDaAna = 25;
+idadeDaAna = "25 anos";
+let dadosDaApi;
+dadosDaApi = 10;
+dadosDaApi = true;
+dadosDaApi = [1, 2, 3];
+dadosDaApi = 'string';
+let curso = "Front-end";
+//# sourceMappingURL=tipos_basicos.js.map
